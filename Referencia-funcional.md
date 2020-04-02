@@ -1,0 +1,29 @@
+## Indice
+
+1. [Descripción general](referencia-funcional#descripcion-general)
+2. [Auto-evaluación](referencia-funcional#auto-evaluacion)
+3. [Información sobre el COVID-19](referencia-funcional#informacion-sobre-el-covid-19)
+
+
+## Descripción general
+
+Cualquier usuario vinculado con la organización sanitaria podrá hacer uso de la app móvil para conocer si es o no un potencial portador de la enfermedad. Para ello, el usuario sólo tendrá que descargar, instalar y hacer uso de la app móvil en su dispositivo.
+
+El diseño de los formularios adopta un estilo minimalista con objeto de que el tiempo de uso de la aplicación se reduzca a escasos minutos.
+
+## Auto-evaluación
+
+El principal activo de la herramienta consiste en ofrecer un mecanismo de auto-evaluación para conocer si el usuario es un potencial portador de la enfermedad. Este mecanismo está constituido por un cuestionario de preguntas y respuestas pre-establecidas, donde las cuestiones están enfocadas a los siguientes aspectos:
+
+1. Sintomatología del usuario.
+2. Presenta factores de riesgo.
+3. Ha convivido con otras personas ya contagiadas.
+4. Ha visitado zonas de alto riesgo.
+
+refieren a síntomas experimentados por el usuario, factores de riesgo o situaciones
+
+El objetivo de este cuestionario consiste en detectar y comunicar a la organización potenciales casos positivos. la relación de respuestas proporcionada, la app móvil determinará si el usuario puede ser considerado como un potencial caso positivo o negativo. Si hubiera indicios de ser un caso positivo, el usuario podrá remitir la información a la organización.
+
+
+
+## Información sobre el COVID-19
