@@ -3,5 +3,5 @@
 ![logo](/docs/img/logo.png)
 
 # Indice de contenidos
-* [Documentación funcional](Documentación funcional)
-* [Documentación técnica](Documentación técnica)
+1. [Documentación funcional](Documentación-funcional)
+2. [Documentación técnica](Documentación-técnica)
