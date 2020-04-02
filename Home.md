@@ -1,4 +1,4 @@
-![cabecera_readme](/docs/img/cabecera_readme.png)
+![cabecera_readme](https://github.com/eCaller/eCallerEpidemiaMovil/docs/img/cabecera_readme.png)
 
 ![logo](/docs/img/logo.png)
 
