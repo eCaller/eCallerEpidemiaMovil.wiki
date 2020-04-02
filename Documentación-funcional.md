@@ -4,7 +4,6 @@
 2. [Auto-evaluación](referencia-funcional#auto-evaluacion)
 3. [Información sobre el COVID-19](referencia-funcional#informacion-sobre-el-covid-19)
 
-
 ## Descripción general
 
 Cualquier usuario vinculado con la organización sanitaria podrá hacer uso de la app móvil para conocer si es o no un potencial portador de la enfermedad. Para ello, el usuario sólo tendrá que descargar, instalar y hacer uso de la app móvil en su dispositivo.
@@ -22,6 +21,6 @@ El principal activo de la herramienta consiste en ofrecer un mecanismo de auto-e
 
 El objetivo de este cuestionario consiste en detectar y comunicar a la organización potenciales casos positivos. la relación de respuestas proporcionada, la app móvil determinará si el usuario puede ser considerado como un potencial caso positivo o negativo. Si hubiera indicios de ser un caso positivo, el usuario podrá remitir la información a la organización.
 
-
-
 ## Información sobre el COVID-19
+
+La app móvi incorpora documentación para asesorar a los usuarios en materia de prevención y protocolos de actuación en referencia a diversos escenarios relacionados con la enfermedad.
