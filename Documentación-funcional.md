@@ -20,8 +20,6 @@ El principal activo de la herramienta consiste en ofrecer un mecanismo de auto-e
 3. Ha convivido con otras personas ya contagiadas.
 4. Ha visitado zonas de alto riesgo.
 
-refieren a síntomas experimentados por el usuario, factores de riesgo o situaciones
-
 El objetivo de este cuestionario consiste en detectar y comunicar a la organización potenciales casos positivos. la relación de respuestas proporcionada, la app móvil determinará si el usuario puede ser considerado como un potencial caso positivo o negativo. Si hubiera indicios de ser un caso positivo, el usuario podrá remitir la información a la organización.
 
 
