@@ -32,8 +32,8 @@ Ha sido desarrollada con las siguientes tecnologías:
 * **`Front-End`**: Vue.js, Apache eCharts y Google Maps.
 * **`Back-End`**: servidores de aplicaciones Nginx y Node.js, y PostgreSql como motor de base de datos para el almacenamiento de la información.
 
-
 ## Infraestructura para el despliegue
 
+Por otro lado, una de las piezas fundamentales en el sistema es su facilidad de despliegue y escalabilidad. Ingenia recomienda su instalación en la nube de Amazon, lo que permite el uso de tecnologías como AWS Elastic Beanstalk (https://aws.amazon.com/es/elasticbeanstalk/) y Docker (https://www.docker.com/).
 
 ![inicio](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/inicio.png)
