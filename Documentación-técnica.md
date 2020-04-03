@@ -17,6 +17,7 @@ eCaller Epidemias se ha desarrolado bajo la licencia GNU GPL v3.0 (https://www.g
 
 ## Arquitectura de la solución
 
+La arquitectura de alto nivel de la solución software, así como las tecnologías seleccionadas para su implementación, se pueden visualizar en la siguiente imagen:
 
 ## App móvil
 
