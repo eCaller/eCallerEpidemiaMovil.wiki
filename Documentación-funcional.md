@@ -1,8 +1,8 @@
 ## Indice
 
-1. [Descripción general](documentacion-funcional#descripcion-general)
-2. [Auto-evaluación](documentacion-funcional#auto-evaluacion)
-3. [Información sobre el COVID-19](documentacion-funcional#informacion-sobre-el-covid-19)
+1. [Descripción general](documentación-funcional#descripción-general)
+2. [Auto-evaluación](documentación-funcional#auto-evaluación)
+3. [Información sobre el COVID-19](documentación-funcional#información-sobre-el-covid-19)
 
 ## Descripción general
 
