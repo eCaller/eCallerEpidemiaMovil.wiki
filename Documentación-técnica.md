@@ -3,10 +3,9 @@
 1. [Descripción general](documentación-técnica#descripción-general)
 2. [Licencia](documentación-técnica#licencia)
 3. [Arquitectura de la solución](documentación-técnica#arquitectura-de-la-solución)
-4. [Licencia](documentación-técnica#licencia)
-5. [App móvil](documentación-técnica#app-móvil)
-6. [Aplicación web](documentación-técnica#aplicación-web)
-7. [Infraestructura para el despliegue](documentación-técnica#infraestructura-para-el-despliegue)
+4. [App móvil](documentación-técnica#app-móvil)
+5. [Aplicación web](documentación-técnica#aplicación-web)
+6. [Infraestructura para el despliegue](documentación-técnica#infraestructura-para-el-despliegue)
 
 
 
