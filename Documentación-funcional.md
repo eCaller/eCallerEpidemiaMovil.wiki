@@ -25,9 +25,14 @@ El objetivo de este cuestionario consiste en detectar y comunicar a la organizac
 
 La app móvi incorpora documentación para asesorar a los usuarios en materia de prevención y protocolos de actuación en referencia a diversos escenarios relacionados con la enfermedad:
 
-- Información sobre el COVID-19.
+- Datos de referencia del COVID-19.
+- Prevención del contagio.
+- Actitudes durante la realización de viajes.
 - Conductas sociales.
+- Factores de riesgo.
 - Embarazo.
+- Acondicionamiento del lugar de trabajo.
 - Uso de mascarillas.
+- Mitos sobre el COVID-19.
 
 Este material forma parte de las recomendaciones publicadas por la OPS (Organización Panamericana de Salud), como institución vinculada a la OMS (Organización Mundial de la Salud).
