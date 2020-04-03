@@ -23,9 +23,15 @@ La arquitectura de alto nivel de la solución software, así como las tecnologí
 
 La app móvil estará disponible en Google Play.
 Ha sido diseñada para Android y en su diseño e implementación se han utilizado las siguientes tecnologías:
-- Front-End: Webview y Vue.js.
+* **`Front-End`**:
+- Webview.
+- Vue.js.
+* **`Front-End`**:
 - Back-End: API Rest para la comunicación con el servidor.
-- Componentes del servidor: Node.js, Ngink y Postresql. 
+* **`Componentes de servidor`**:
+- Node.js.
+- Ngink.
+- Postresql. 
 
 ## Aplicación web
 
