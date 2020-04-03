@@ -24,7 +24,6 @@ El principal activo de la herramienta consiste en ofrecer un mecanismo de auto-e
 
 El objetivo de este cuestionario consiste en detectar y comunicar a la organización potenciales casos positivos. la relación de respuestas proporcionada, la app móvil determinará si el usuario puede ser considerado como un potencial caso positivo o negativo. Si hubiera indicios de ser un caso positivo, el usuario podrá remitir la información a la organización.
 
-![triage_1](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/triage_01.jpg)
 ![triage_2](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/triage_02.jpg)
 ![triage_3](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/triage_03.jpg)
 
