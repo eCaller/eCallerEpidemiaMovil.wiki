@@ -10,8 +10,8 @@ Cualquier usuario vinculado con la organización sanitaria podrá hacer uso de l
 
 El diseño de los formularios adopta un estilo minimalista con objeto de que el tiempo de uso de la aplicación se reduzca a escasos minutos.
 
-![inicio](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/inicio.jpg)
-![seleccion](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/seleccion.jpg)
+![inicio](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/inicio.png)
+![seleccion](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/seleccion.png)
 
 ## Auto-evaluación
 
