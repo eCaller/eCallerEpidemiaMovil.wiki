@@ -41,4 +41,3 @@ Ha sido diseñada para Android y en su diseño e implementación se han utilizad
 
 
 ![inicio](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/inicio.png)
-![seleccion](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/seleccion.png)
