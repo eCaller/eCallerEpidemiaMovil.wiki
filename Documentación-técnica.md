@@ -30,7 +30,7 @@ Ha sido diseñada para Android y en su diseño e implementación se han utilizad
 
 Ha sido desarrollada con las siguientes tecnologías:
 * **`Front-End`**: Vue.js, Apache eCharts y Google Maps.
-* **`Back-End`**: servidores de aplicaciones Ngix y Node.js, y PostgreSql como motor de base de datos para el almacenamiento de la información.
+* **`Back-End`**: servidores de aplicaciones Nginx y Node.js, y PostgreSql como motor de base de datos para el almacenamiento de la información.
 
 
 ## Infraestructura para el despliegue
