@@ -1,8 +1,15 @@
 ## Indice
 
-1. [Descripción general](documentación-funcional#descripción-general)
-2. [Auto-evaluación](documentación-funcional#auto-evaluación)
-3. [Información sobre el COVID-19](documentación-funcional#información-sobre-el-covid-19)
+1. [Descripción general](documentación-técnica#descripción-general)
+2. [Licencia](documentación-técnica#licencia)
+3. [Arquitectura de la solución](documentación-técnica#arquitectura-de-la-solución)
+4. [Licencia](documentación-técnica#licencia)
+5. [App móvil](documentación-técnica#app-móvil)
+6. [Aplicación web](documentación-técnica#aplicación-web)
+7. [Infraestructura para el despliegue](documentación-técnica#infraestructura-para-el-despliegue)
+
+
+
 
 ## Descripción general
 
