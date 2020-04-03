@@ -13,6 +13,7 @@ El software desarrollado por Ingenia (en adelante, eCaller Epidemias) se concibe
 
 ## Licencia
 
+eCaller Epidemias se ha desarrolado bajo la licencia GNU GPL v3.0 (https://www.gnu.org/licenses/gpl-3.0.html) para que todos aquellos organismos que deseen, puedan adaptarlo a sus necesidades.
 
 ## Arquitectura de la solución
 
