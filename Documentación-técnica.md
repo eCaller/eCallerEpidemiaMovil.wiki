@@ -25,10 +25,12 @@ La app móvil estará disponible en Google Play.
 Ha sido diseñada para Android y en su diseño e implementación se han utilizado las siguientes tecnologías:
 * **`Front-End`**: Webview y Vue.js.
 * **`Back-End`**: API Rest para la comunicación con el servidor.
-* **`Componentes de servidor`**: Node.js, Ngink y Postresql. 
 
 ## Aplicación web
 
+Ha sido desarrollada con las siguientes tecnologías:
+* **`Front-End`**: Vue.js, Apache eCharts y Google Maps.
+* **`Back-End`**: Servidores de aplicaciones Ngix y Node.js, y PostgreSql como motor de base de datos para el almacenamiento de la información.
 
 
 ## Infraestructura para el despliegue
