@@ -10,6 +10,9 @@ Cualquier usuario vinculado con la organización sanitaria podrá hacer uso de l
 
 El diseño de los formularios adopta un estilo minimalista con objeto de que el tiempo de uso de la aplicación se reduzca a escasos minutos.
 
+![inicio](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/inicio.png)
+![seleccion](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/seleccion.png)
+
 ## Auto-evaluación
 
 El principal activo de la herramienta consiste en ofrecer un mecanismo de auto-evaluación para conocer si el usuario es un potencial portador de la enfermedad. Este mecanismo está constituido por un cuestionario de preguntas y respuestas pre-establecidas, donde las cuestiones están enfocadas a los siguientes aspectos:
