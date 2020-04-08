@@ -69,13 +69,15 @@ La app móvil incorpora algunos datos relativos sobre aquellos aspectos que se c
 
 * Información sobre el COVID-19:
    - Datos de referencia del COVID-19.
-o	Mitos.
-•	Actitudes para prevenir el contagio:
-o	Prevención del contagio.
-o	Actitudes durante la realización de viajes.
-o	Factores de riesgo.
-o	Embarazo.
-•	Protocolos de actuación:
-o	Conductas sociales.
-o	Acondicionamiento del lugar de trabajo.
-o	Uso de mascarillas.
+   - Mitos.
+* Actitudes para prevenir el contagio:
+   - Prevención del contagio.
+   - Actitudes durante la realización de viajes.
+   - Factores de riesgo.
+   - Embarazo.
+* Protocolos de actuación:
+   - Conductas sociales.
+   - Acondicionamiento del lugar de trabajo.
+   - Uso de mascarillas.
+
+Este material forma parte de las recomendaciones publicadas por la OPS (Organización Panamericana de Salud), como institución vinculada a la OMS (Organización Mundial de la Salud).
