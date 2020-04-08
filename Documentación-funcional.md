@@ -1,7 +1,7 @@
 ## Indice
 
 1. [Descripción general](documentación-funcional#descripción-general)
-2. [Política de privacidad](documentación-funcional#política-privacidad)
+2. [Política de privacidad](documentación-funcional#política-de-privacidad)
 3. [Auto-evaluación](documentación-funcional#auto-evaluación)
 4. [Información sobre el COVID-19](documentación-funcional#información-sobre-el-covid-19)
 
