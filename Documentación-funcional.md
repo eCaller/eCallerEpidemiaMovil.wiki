@@ -1,12 +1,14 @@
 ## Indice
 
 1. [Descripción general](documentación-funcional#descripción-general)
-2. [Auto-evaluación](documentación-funcional#auto-evaluación)
-3. [Información sobre el COVID-19](documentación-funcional#información-sobre-el-covid-19)
+2. [Política de privacidad](documentación-funcional#política-privacidad)
+3. [Auto-evaluación](documentación-funcional#auto-evaluación)
+4. [Información sobre el COVID-19](documentación-funcional#información-sobre-el-covid-19)
 
 ## Descripción general
 
 Es una herramienta cuyo uso está destinado a los ciudadanos. Los objetivos que se persiguen con su utilización son los siguientes:
+
 * Descargar de un elevado volumen de llamadas a los centros de coordinación de las organizaciones sanitarias.
 * Facilitar al ciudadano un mecanismo sencillo de auto-evaluación para conocer si presenta algún síntoma compatible con el desarrollo de la enfermedad vírica.
 * Suministrar a cualquier ciudadano una herramienta ágil para comunicar a la organización sanitaria si es un potencial portador de la enfermedad.
@@ -19,16 +21,20 @@ Cualquier usuario vinculado con la organización sanitaria podrá hacer uso de l
 
 En los siguientes apartados describiremos cada una de las funcionalidades proporcionadas por la app móvil.
 
+## Política de privacidad
+
+Al ejecutar la app móvil, el primer formulario visible es el que refiere a la política de privacidad. Este aspecto es importante para que el ciudadano conozca cuál va a ser el trato que se le dará a la información que suministre durante el uso de la app móvil. Para utilizar la app móvil, el usuario deberá aceptar la política de privacidad. 
+
 ## Auto-evaluación
 
-El principal activo de la herramienta consiste en ofrecer un mecanismo de auto-evaluación para conocer si el usuario es un potencial portador de la enfermedad. Este mecanismo está constituido por un cuestionario de preguntas y respuestas pre-establecidas, donde las cuestiones están enfocadas a los siguientes aspectos:
+El principal activo de la app móvil consiste en ofrecer un mecanismo de auto-evaluación (triage) para conocer si el usuario es un potencial portador de la enfermedad. Este mecanismo está constituido por un cuestionario de preguntas y respuestas pre-establecidas, donde las cuestiones están enfocadas a los siguientes aspectos:
 
-1. Sintomatología del usuario.
-2. Presenta factores de riesgo.
-3. Ha convivido con otras personas ya contagiadas.
-4. Ha visitado zonas de alto riesgo.
+* Sintomatología del usuario.
+* Presencia de factores de riesgo.
+* Convivencia con otras personas ya contagiadas.
+* Ha visitado zonas de alto riesgo.
 
-El objetivo de este cuestionario consiste en detectar y comunicar a la organización potenciales casos positivos. la relación de respuestas proporcionada, la app móvil determinará si el usuario puede ser considerado como un potencial caso positivo o negativo. Si hubiera indicios de ser un caso positivo, el usuario podrá remitir la información a la organización.
+El objetivo de este cuestionario consiste en detectar y comunicar a la organización sanitaria potenciales casos positivos de contagio
 
 ![triage_1](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/triage_1.png)
 ![triage_3](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/triage_3.png)
