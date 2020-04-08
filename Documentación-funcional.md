@@ -55,19 +55,27 @@ El usuario podrá seleccionar marcar todos aquellos valores que se correspondan 
 
 A través del triage, la app móvil determinará si el usuario puede ser considerado como un potencial portador de la enfermedad. Si el resultado del mecanismo de auto-evaluación fuera positivo, el usuario podrá remitir la cumplimentación del cuestionario a la organización sanitaria mediante un formulario especifico con algunos datos básicos de identificación.
 
+Los datos que aparecen en el formulario de envío de datos del usuario son los siguientes:
+* Nombre y apellidos.
+* DNI.
+* Teléfono de contacto.
+* Correo electrónico:
+* Edad.
+* Dirección del domicilio.
 
 ## Información sobre el COVID-19
 
-La app móvi incorpora documentación para asesorar a los usuarios en materia de prevención y protocolos de actuación en referencia a diversos escenarios relacionados con la enfermedad:
+La app móvil incorpora algunos datos relativos sobre aquellos aspectos que se conocen de la enfermedad vírica, así como para asesorar a los usuarios en materia de prevención y protocolos de actuación en situaciones de diversa naturaleza. En particular, los temas sobre los que el usuario puede consultar información, son los siguientes:
 
-- Datos de referencia del COVID-19.
-- Prevención del contagio.
-- Actitudes durante la realización de viajes.
-- Conductas sociales.
-- Factores de riesgo.
-- Embarazo.
-- Acondicionamiento del lugar de trabajo.
-- Uso de mascarillas.
-- Mitos sobre el COVID-19.
-
-Este material forma parte de las recomendaciones publicadas por la OPS (Organización Panamericana de Salud), como institución vinculada a la OMS (Organización Mundial de la Salud).
+* Información sobre el COVID-19:
+   - Datos de referencia del COVID-19.
+o	Mitos.
+•	Actitudes para prevenir el contagio:
+o	Prevención del contagio.
+o	Actitudes durante la realización de viajes.
+o	Factores de riesgo.
+o	Embarazo.
+•	Protocolos de actuación:
+o	Conductas sociales.
+o	Acondicionamiento del lugar de trabajo.
+o	Uso de mascarillas.
