@@ -6,7 +6,4 @@
 
 [1.4. Información sobre el COVID-19](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.4.-información-sobre-el-covid_19)
 
-
-
-
 > ###### [< Pág. anterior](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/) - [Pág. siguiente >](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.1.-Descripción-general)
