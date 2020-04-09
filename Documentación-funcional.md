@@ -1,4 +1,4 @@
-[1. Descripción general](/1.-descripción-general)
+[1. Descripción general](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.-descripción-general)
 
 [2. Política de privacidad](documentación-funcional#2---política-de-privacidad)
 
