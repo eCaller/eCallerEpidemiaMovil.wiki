@@ -8,7 +8,7 @@
 
 4. [Información sobre el COVID-19](documentación-funcional#información-sobre-el-covid-19)
 
-## Descripción general
+## 1. Descripción general
 
 Es una herramienta cuyo uso está destinado a los ciudadanos. Los objetivos que se persiguen con su utilización son los siguientes:
 
