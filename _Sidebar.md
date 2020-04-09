@@ -1,0 +1,2 @@
+* [1. Documentación funcional](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/documentación-funcional)
+* [2. Documentación técnica](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/documentación-técnica)
