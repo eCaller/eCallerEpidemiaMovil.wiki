@@ -1,6 +1,6 @@
 ## Indice
 
-[1. Descripción general](documentación-funcional#1--descripción-general)
+[1. Descripción general](documentación-funcional#1.-descripción-general)
 
 2. [Política de privacidad](documentación-funcional#política-de-privacidad)
 
