@@ -9,4 +9,4 @@
 
 
 
-> ###### [< Pág. anterior](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/documentación-funcional) - [Pág. siguiente >](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.1.-Descripción-general)
+> ###### [< Pág. anterior](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/) - [Pág. siguiente >](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.1.-Descripción-general)
