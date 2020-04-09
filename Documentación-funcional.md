@@ -1,6 +1,6 @@
 [1. Descripción general](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.-descripción-general)
 
-[2. Política de privacidad](documentación-funcional#2---política-de-privacidad)
+[2. Política de privacidad](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.-política-de-privacidad)
 
 [3. Auto-evaluación](documentación-funcional#3---auto-evaluación)
 
