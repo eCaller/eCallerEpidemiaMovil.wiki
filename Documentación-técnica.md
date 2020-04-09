@@ -9,3 +9,6 @@
 [2.5. Aplicación web](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.5.-Aplicación-web)  
 
 [2.6. Infraestructura para el despliegue](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.6.-Infraestructura-para-el-despliegue)
+
+>>
+> ###### [< Pág. anterior](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/) - [Pág. siguiente >](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.1.-Descripción-general)
