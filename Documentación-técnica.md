@@ -1,11 +1,9 @@
-## Indice
-
-1. [Descripción general](documentación-técnica#descripción-general)
-2. [Licencia](documentación-técnica#licencia)
-3. [Arquitectura de la solución](documentación-técnica#arquitectura-de-la-solución)
-4. [App móvil](documentación-técnica#app-móvil)
-5. [Aplicación web](documentación-técnica#aplicación-web)
-6. [Infraestructura para el despliegue](documentación-técnica#infraestructura-para-el-despliegue)
+[2.1. Descripción general](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.1.-Descripción-general)  
+[2.2. Licencia](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.2.-Licencia)  
+[2.3. Arquitectura de la solución](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.3.-Arquitectura-de-la-solución)  
+[2.4. App móvil](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.4.-App-móvil)  
+[2.5. Aplicación web](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.5.-Aplicación-web)  
+[2.6. Infraestructura para el despliegue](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.6.-Infraestructura-para-el-despliegue)
 
 ## Descripción general
 
