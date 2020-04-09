@@ -1,6 +1,6 @@
 ## Indice
 
-[1. Descripción general](documentación-funcional#1-descripción-general)
+[1. Descripción general](documentación-funcional#1.-descripción-general)
 
 2. [Política de privacidad](documentación-funcional#política-de-privacidad)
 
@@ -8,7 +8,7 @@
 
 4. [Información sobre el COVID-19](documentación-funcional#información-sobre-el-covid-19)
 
-## 1 Descripción general
+## 1. Descripción general
 
 Es una herramienta cuyo uso está destinado a los ciudadanos. Los objetivos que se persiguen con su utilización son los siguientes:
 
