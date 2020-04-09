@@ -1,14 +1,14 @@
 ## Indice
 
-[1. Descripción general](documentación-funcional#1.-descripción-general)
+[1. Descripción general](documentación-funcional#1---descripción-general)
 
-2. [Política de privacidad](documentación-funcional#política-de-privacidad)
+[2. Política de privacidad](documentación-funcional#2---política-de-privacidad)
 
-3. [Auto-evaluación](documentación-funcional#auto-evaluación)
+[3. Auto-evaluación](documentación-funcional#3---auto-evaluación)
 
-4. [Información sobre el COVID-19](documentación-funcional#información-sobre-el-covid-19)
+[4. Información sobre el COVID-19](documentación-funcional#4---información-sobre-el-covid-19)
 
-## 1. Descripción general
+## 1 - Descripción general
 
 Es una herramienta cuyo uso está destinado a los ciudadanos. Los objetivos que se persiguen con su utilización son los siguientes:
 
@@ -24,11 +24,11 @@ Cualquier usuario vinculado con la organización sanitaria podrá hacer uso de l
 
 En los siguientes apartados describiremos cada una de las funcionalidades proporcionadas por la app móvil.
 
-## Política de privacidad
+## 2 - Política de privacidad
 
 Al ejecutar la app móvil, el primer formulario visible es el que refiere a la política de privacidad. Este aspecto es importante para que el ciudadano conozca cuál va a ser el trato que se le dará a la información que suministre durante el uso de la app móvil. Para utilizar la app móvil, el usuario deberá aceptar la política de privacidad. 
 
-## Auto-evaluación
+## 3 - Auto-evaluación
 
 El principal activo de la app móvil consiste en ofrecer un mecanismo de auto-evaluación (triage) para conocer si el usuario es un potencial portador de la enfermedad. Este mecanismo está constituido por un cuestionario de preguntas y respuestas pre-establecidas, donde las cuestiones están enfocadas a los siguientes aspectos:
 
@@ -66,7 +66,7 @@ Los datos que aparecen en el formulario de envío de datos del usuario son los s
 * Edad.
 * Dirección del domicilio.
 
-## Información sobre el COVID-19
+## 4 - Información sobre el COVID-19
 
 La app móvil incorpora algunos datos relativos sobre aquellos aspectos que se conocen de la enfermedad vírica, así como para asesorar a los usuarios en materia de prevención y protocolos de actuación en situaciones de diversa naturaleza. En particular, los temas sobre los que el usuario puede consultar información, son los siguientes:
 
