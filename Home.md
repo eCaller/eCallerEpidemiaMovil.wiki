@@ -2,6 +2,8 @@
 
 ![logo](https://github.com/eCaller/eCallerEpidemiaMovil/blob/master/docs/img/logo.png)
 
+> Versión en inglés (en desarrollo)
+
 # Índice de contenidos
 [1. Documentación funcional](documentación-funcional)
 
