@@ -13,4 +13,4 @@
 [2.6. Infrastructure for deployment](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.6.-Infrastructure-for-deployment)
 
 >>
-> ###### [< Previous page](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/) - [Next page >](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.1.-General-description)
+> ###### [< Previous page](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/Home_en) - [Next page >](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.1.-General-description)
