@@ -1,9 +1,27 @@
 **Idioma: Español**  
+[Índice de contenidos](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/)  
+
 [1. Documentación funcional](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/documentación-funcional)  
 [1.1. Descripción general](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.1.-Descripción-general)  
 [1.2. Política de privacidad](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.2.-Política-de-privacidad)  
 [1.3. Autoevaluación](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.3.-Autoevaluación)  
 [1.4. Información sobre el COVID-19](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.4.-Información-sobre-el-COVID_19)  
+[2. Documentación técnica](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/documentación-técnica)  
+[2.1. Descripción general](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.1.-Descripción-general)  
+[2.2. Licencia](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.2.-Licencia)  
+[2.3. Arquitectura de la solución](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.3.-Arquitectura-de-la-solución)  
+[2.4. App móvil](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.4.-App-móvil)  
+[2.5. Aplicación web](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.5.-Aplicación-web)  
+[2.6. Infraestructura para el despliegue](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.6.-Infraestructura-para-el-despliegue)
+
+**Language: English**  
+[Index](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/home_en)  
+
+[1. Functional description](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/Functional-description)  
+[1.1. General description](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.1.-General-description)  
+[1.2. Privacy policy](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.2.-Privacy policy)  
+[1.3. Self-assessment](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.3.-Self-assessment)  
+[1.4. Information on COVID-19](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.4.-Information-on-COVID_19)  
 [2. Documentación técnica](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/documentación-técnica)  
 [2.1. Descripción general](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.1.-Descripción-general)  
 [2.2. Licencia](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.2.-Licencia)  
