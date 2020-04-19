@@ -1,4 +1,4 @@
-> Versión en inglés (en desarrollo)
+> [Versión en **inglés**](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/Functional-description)
 
 [1.1. Descripción general](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/1.1.-descripción-general)
 
