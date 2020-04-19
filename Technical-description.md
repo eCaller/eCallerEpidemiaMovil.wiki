@@ -1,16 +1,16 @@
 > [**Spanish** version](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/Documentación-técnica)
 
-[2.1. General-description](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.1.-General-description)  
+[2.1. General description](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.1.-General-description)  
 
 [2.2. Licensing](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.2.-Licensing)  
 
-[2.3. Solution-arquitecture](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.3.-Solution-arquitecture)  
+[2.3. Solution arquitecture](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.3.-Solution-arquitecture)  
 
-[2.4. Mobile-app](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.4.-Mobile-app)  
+[2.4. Mobile app](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.4.-Mobile-app)  
 
-[2.5. Web-application](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.5.-Web-application)  
+[2.5. Web application](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.5.-Web-application)  
 
-[2.6. Infrastructure-for-deployment](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.6.-Infrastructure-for-deployment)
+[2.6. Infrastructure for deployment](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.6.-Infrastructure-for-deployment)
 
 >>
 > ###### [< Previous page](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/) - [Next page >](https://github.com/eCaller/eCallerEpidemiaMovil/wiki/2.1.-General-description)
